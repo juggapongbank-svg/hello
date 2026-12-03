@@ -1,0 +1,38 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    padding: 15px;
+    cursor: pointer;
+}
+
+nav > div.logo{
+    border: 2px burlywood solid;
+    display: flex;
+    justify-content: space-around;
+}
+
+ul.nav-list{
+    display: flex;
+    flex-direction: row;
+}
+ul.nav-list > li > a {
+    padding: 10px;
+    border: 2px solid rebeccapurple;
+    border-radius: 50px;
+}
+
+.background {
+    background: rgb(197, 111, 197);
+    background-blend-mode: darken;
+    background-size: cover;
+}
+
+div.theme-switcher {
+    background-color: aquamarine;
+    padding: 50px;
+    justify-content: space-around;
+    border: 10px solid black;
+}

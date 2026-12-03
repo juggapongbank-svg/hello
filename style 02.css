@@ -1,0 +1,20 @@
+.navbar {
+    background-color: red;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+}
+.background {
+    background-color: greenyellow;
+}
+div.theme-switcher {
+    background-color: maroon;
+    padding: 50px;
+    justify-content: space-around;
+    border: 10px solid black;
+}

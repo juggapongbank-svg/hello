@@ -1,0 +1,14 @@
+.navbar {
+    background-color: #ff6b6b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.background {
+    background-color: #4ecdc4;
+}
